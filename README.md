@@ -87,6 +87,8 @@ The following history is based on the maintainer's notes in `PikeReader.m` and p
 
 The included **`Calculate_m.m`** was developed with contributions from **Daniel Jakubczyk, Anastasiya Derkachova, Tho Do Duc, Gennadiy Derkachov, Kwasi Nyandey, and Sima Alikhanzadeh-Arani**; see its own header. Individual source-file author notices remain intact. The people named here are not necessarily all copyright owners of every file in the archive.
 
+All the work was carried out as part of scientific research conducted at the Institute of Physics of the Polish Academy of Sciences.
+
 ## License and reference
 
 PikeReader is distributed under the **[BSD 3-Clause License](LICENSE)**, following the collaborators' reported agreement to make the code available. See the `LICENSE` file for terms; preserve existing source-level attributions. This license applies to the contributed software material, **not** to MATLAB, the CUDA SDK, third-party tooling, or the independently maintained MRFin project. Historical build-options files are retained for provenance and may contain externally derived configuration material.

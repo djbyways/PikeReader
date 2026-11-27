@@ -6,6 +6,8 @@ function varargout = PikeReader(varargin)
 %  were introduced by Daniel Jakubczyk
 %  The cross connected MRFin project was very signifficantly and fruitfully worked on
 %  by Szymon Migacz - some codes overlap, hence the acknowledgment
+%  All the work was carried out as part of scientific research conducted 
+%  at the Institute of Physics of the Polish Academy of Sciences.
 
 % Generally the code serves to process the movie of, so called, Mie scattering on a microdroplet,
 % recorded with the Pike camera (so the code name) using ARW6 codec (16-bit raw image frames)
